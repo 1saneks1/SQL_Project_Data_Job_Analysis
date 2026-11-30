@@ -46,7 +46,8 @@ Here's the breakdown of the top data analyst jobs in 2023 in Germany:
 - **Company Leader :** Bosch Group holds 4 of the top 10 positions (40%), including the top three spots. However there's a noticeable gap between Bosch's salaries. The company also offers the role with the lowest salary in the top 10 : $111,175.
 - **Mostly Full-Time Roles :** 9 of the top 10 paying jobs are full-time. The only exception is the Fraunhofer-Gesellschaft role, which offers both full-time and part-time options and has the fourth highest salary at $179,500.
 
-![Top Paying Roles](project_sql/assets/top_paying_jobs.png)
+![Top Paying Roles](project_sql/assets/top_paying_jobs.png) 
+
 *Bar graph visualizing the salary for the top 10 salaries for data analysts in Germany; Generated this graph in Excel from my SQL queries*
 
 ### 2. Skills for Top Paying Jobs
@@ -88,7 +89,8 @@ Here's the breakdown of the most demanded skills for the top 10 highest paying d
 - **Tableau**, **SQL** and **Spark** follow with 3 mentions each.
 - **R**, **Looker**, **GCP**, and **GitHub** appear in 2 postings each, while **NoSQL** and **Power BI** are mentioned only once.
 
-![Top Skills in Top Paying Roles](project_sql/assets/top%20skills%20in%20top%20paying%20jobs.png)
+![Top Skills in Top Paying Roles](project_sql/assets/top%20skills%20in%20top%20paying%20jobs.png) 
+
 *Bar graph visualizing the count of skills for the top 10 paying jobs for data analysts; Generated this graph in Excel from my SQL queries*
 
 ### 3. In-Demand Skills for Data Analysts
@@ -178,7 +180,8 @@ ORDER BY
 LIMIT 10
 ```
 
-![Optimal Skills](project_sql/assets/optimal%20skills%20pic.png)
+![Optimal Skills](project_sql/assets/optimal%20skills%20pic.png) 
+
 *Table of the most optimal skills for Data Analysts in Germany in 2023*
 
 Here's a breakdown of the most optimal skills for Data Analysts:
