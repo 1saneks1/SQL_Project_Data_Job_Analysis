@@ -10,5 +10,5 @@ WHERE
     salary_year_avg IS NOT NULL
 GROUP BY skill_name
 ORDER BY salary_avg DESC
-LIMIT 10
+LIMIT 25
 

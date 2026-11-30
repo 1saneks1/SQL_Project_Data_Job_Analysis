@@ -57,6 +57,6 @@ GROUP BY
 HAVING 
     COUNT(skills_job_dim.job_id) > 5
 ORDER BY
-    salary_avg,
+    salary_avg DESC,
     demand_count
 LIMIT 10

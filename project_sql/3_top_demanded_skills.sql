@@ -1,4 +1,3 @@
-
 SELECT 
     skills AS skill_name,
     COUNT(skills_job_dim.job_id) AS skill_count
