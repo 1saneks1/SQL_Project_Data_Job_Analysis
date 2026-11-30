@@ -46,7 +46,7 @@ Here's the breakdown of the top data analyst jobs in 2023 in Germany:
 - **Company Leader :** Bosch Group holds 4 of the top 10 positions (40%), including the top three spots. However there's a noticeable gap between Bosch's salaries. The company also offers the role with the lowest salary in the top 10 : $111,175.
 - **Mostly Full-Time Roles :** 9 of the top 10 paying jobs are full-time. The only exception is the Fraunhofer-Gesellschaft role, which offers both full-time and part-time options and has the fourth highest salary at $179,500.
 
-![Top Paying Roles](assets\top_paying_jobs.png)
+![Top Paying Roles](project_sql/assets/top_paying_jobs.png)
 *Bar graph visualizing the salary for the top 10 salaries for data analysts in Germany; Generated this graph in Excel from my SQL queries*
 
 ### 2. Skills for Top Paying Jobs
@@ -88,7 +88,7 @@ Here's the breakdown of the most demanded skills for the top 10 highest paying d
 - **Tableau**, **SQL** and **Spark** follow with 3 mentions each.
 - **R**, **Looker**, **GCP**, and **GitHub** appear in 2 postings each, while **NoSQL** and **Power BI** are mentioned only once.
 
-![Top Skills in Top Paying Roles](assets/top%20skills%20in%20top%20paying%20jobs.png)
+![Top Skills in Top Paying Roles](project_sql/assets/top%20skills%20in%20top%20paying%20jobs.png)
 *Bar graph visualizing the count of skills for the top 10 paying jobs for data analysts; Generated this graph in Excel from my SQL queries*
 
 ### 3. In-Demand Skills for Data Analysts
@@ -117,7 +117,7 @@ Here's the breakdown of the most demanded skillls for data analysts in Germany i
 - **Python** is second with 2,316 postings, about 27% fewer than SQL.
 - **Tableau**, **Excel**, and **Power BI** are close to each other with 1,370, 1,327, and 1,303 postings, each roughly half of SQL's demand.
 
-![Most In-Demand Skills](assets/top%20demanded%20skills.png)
+![Most In-Demand Skills](project_sql/assets/top%20demanded%20skills.png)
 
 *Bar graph showing the 5 most requested skills across all data analyst job postings in Germany; generated in Excel from my SQL queries*
 
@@ -147,7 +147,7 @@ Here's the breakdown of the results for top paying skills for Data Analysts in G
 - **Power BI is the lowest-paying skill at $97,749**, about 41% less than the top group.
 - The gap between the highest and lowest average salary is large: the top skills pay roughly 70% more than Power BI.
 
-![Top Skill by Salary](assets/top%20skills%20by%20salary.png)
+![Top Skill by Salary](project_sql/assets/top%20skills%20by%20salary.png)
 
 *Table of the average salary for top 25 paying skills for data analysts. From Excel.*
 
@@ -178,7 +178,7 @@ ORDER BY
 LIMIT 10
 ```
 
-![Optimal Skills](assets/optimal%20skills%20pic.png)
+![Optimal Skills](project_sql/assets/optimal%20skills%20pic.png)
 *Table of the most optimal skills for Data Analysts in Germany in 2023*
 
 Here's a breakdown of the most optimal skills for Data Analysts:
